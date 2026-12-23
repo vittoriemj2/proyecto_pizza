@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú | La Pizzería</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">🍕 La Pizzería</a>
+    <nav>
+      <a href="index.html" aria-current="page">Menú</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="login.html">Ingresar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Pizzas al horno, como en casa</h1>
+      <p>Elegí tus favoritas y armá tu pedido.</p>
+    </section>
+
+    <div class="layout">
+      <div>
+        <h2>Pizzas</h2>
+        <div class="grid" id="pizzas"></div>
+        <h2>Bebidas</h2>
+        <div class="grid" id="bebidas"></div>
+      </div>
+      <aside class="cart">
+        <h2>Tu pedido <span class="badge" id="badge">0</span></h2>
+        <ul id="items"></ul>
+        <p class="total">Total <strong id="total">$ 0</strong></p>
+      </aside>
+    </div>
+  </main>
+
+  <footer>© 2026 La Pizzería</footer>
+  <script src="js/productos.js"></script>
+  <script src="js/carrito.js"></script>
+</body>
+</html>
